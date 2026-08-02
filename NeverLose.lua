@@ -62,15 +62,15 @@ local Options = {
     KillAura = false,
     KillAuraRange = 20,
     Godmode = false,
-    AntiFreeze = false,
+    AntiFreeze = true,
     JumpBoost = true,
     JumpBoostSpeed = 28,
     PurpleWorld = true,
-    XRay = false,
+    XRay = true,
     Fly = false,
     FlySpeed = 50,
-    HitboxExpander = false,
-    HitboxSize = 10
+    HitboxExpander = true,
+    HitboxSize = 25
 }
  
 local OriginalLighting = {
@@ -122,7 +122,7 @@ local function SetXRay(state)
                 local model = obj:FindFirstAncestorOfClass("Model")
                 if model and Players:GetPlayerFromCharacter(model) then continue end
                 if not xrayParts[obj] then xrayParts[obj] = obj.LocalTransparencyModifier end
-                obj.LocalTransparencyModifier = 0.85
+                obj.LocalTransparencyModifier = 0.35
             end
         end
     else
