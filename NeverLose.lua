@@ -1480,4 +1480,4 @@ table.insert(_G.NL_Connections, RunService.RenderStepped:Connect(function()
     MiscMod.Update()
 end))
 
-print("✅ V5 | KillSound inteligentny w MISC | Insert = menu")
+print("Get Better Get Neverlose! | Neverlose | ブロンディ")
