@@ -30,7 +30,7 @@ _G.NL_Drawings, _G.NL_Connections = {}, {}
 
 local TeleportBind = Enum.KeyCode.T
 local ChatBind = Enum.KeyCode.B
-local ChatMessage = "siema"
+local ChatMessage = "Get Better Get Neverlose!"
 local PrevPlayerBind = Enum.KeyCode.Q
 local NextPlayerBind = Enum.KeyCode.E
 
